@@ -1,6 +1,31 @@
 [
   {
     "addedCount": 8,
+    "fetchedAt": "2026-12-26T18:20:43.605Z",
+    "id": 84,
+    "ideaIds": [
+      904,
+      905,
+      906,
+      907,
+      908,
+      909,
+      910,
+      911
+    ],
+    "titles": [
+      "ULTRAKILL拆一角 · 抛币弹射局",
+      "足球经理拆一角 · 补时换人逆转局",
+      "Exquisite Corpse · 盲拼怪兽局",
+      "Honey Heist · 熊熊偷蜜局",
+      "Cosmic Encounter · 外星盟约局",
+      "Draw a Fish · 画鱼入缸局",
+      "A Dance of Fire and Ice · 双星踩拍局",
+      "Akari · 点灯不互照局"
+    ]
+  },
+  {
+    "addedCount": 8,
     "fetchedAt": "2026-12-26T06:27:37.662Z",
     "id": 83,
     "ideaIds": [
